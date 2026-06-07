@@ -1,0 +1,7 @@
+venv/
+*.products.csv
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+output/products/
